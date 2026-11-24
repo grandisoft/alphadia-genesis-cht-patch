@@ -1,0 +1,25 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- 构建中间产物 ---
+orig/
+patch_out/
+*.orig
+*.bak
+*_backup.*
+
+# --- 编辑器 / 系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 临时 ---
+*.tmp
+*.log
+~$*
