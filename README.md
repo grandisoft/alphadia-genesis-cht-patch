@@ -112,6 +112,8 @@ python tools/build_patch2.py
 `tools/build_patch2.py` 頂部的 `BASE` 需指向**日文原版**的 `resources.assets`
 所在目錄（`orig/`），不可用已安裝補丁的檔案當輸入，否則會把已漢化內容誤判為原文。
 
+腳本內的路徑硬編碼自開發機，執行前請按 `tools/README.md` 的說明替換為你自己的路徑。
+
 > 註：2.0 的「段尾填充重排」是對構建產物所做的後處理步驟，對應腳本未隨本次發布一併整理。
 > 若需從零復現 2.0 字節，請在 `build_patch2.py` 產出後，對每個 TextAsset 的 `m_Script`
 > 套用規則：把每段末尾的 `(\K|\E)((%C0%| )+)` 改寫為 `((%C0%| )+)(\K|\E)`，段長保持不變。
